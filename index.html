@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apteka - Sog'lig'ingiz biz uchun muhim</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container navbar-content">
+            <a href="#" class="logo">
+                <i class="fas fa-leaf"></i>
+                <span>Apteka+</span>
+            </a>
+            
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">Bosh sahifa</a>
+                <a href="#dorilar" class="nav-link">Dorilar</a>
+                <a href="#osimliklar" class="nav-link">Dorivor o'simliklar</a>
+                <a href="#vitaminlar" class="nav-link">Vitaminlar</a>
+                <a href="#aksiyalar" class="nav-link">Aksiyalar</a>
+                <a href="#haqida" class="nav-link">Biz haqimizda</a>
+                <a href="#kontakt" class="nav-link">Kontakt</a>
+            </div>
+
+            <div class="nav-actions">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Qidirish...">
+                    <i class="fas fa-search"></i>
+                </div>
+                <button class="cart-btn" id="cartBtn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Sog'lig'ingiz biz uchun muhim</h1>
+                <p>Sifatli dorilar va tabiiy dorivor o'simliklar. Tez yetkazib berish va professional maslahat.</p>
+                <div class="hero-buttons">
+                    <a href="#dorilar" class="btn btn-primary">Xarid qilish</a>
+                    <a href="#osimliklar" class="btn btn-outline">Dorivor o'simliklar</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=600&h=500&fit=crop" alt="Apteka">
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Mashhur kategoriyalar</h2>
+            <div class="categories-grid">
+                <div class="category-card" data-category="dorilar">
+                    <div class="category-icon"><i class="fas fa-pills"></i></div>
+                    <h3>Dorilar</h3>
+                    <p>Barcha turdagi dorilar</p>
+                </div>
+                <div class="category-card" data-category="osimliklar">
+                    <div class="category-icon"><i class="fas fa-seedling"></i></div>
+                    <h3>Dorivor o'simliklar</h3>
+                    <p>Tabiiy vositalar</p>
+                </div>
+                <div class="category-card" data-category="vitaminlar">
+                    <div class="category-icon"><i class="fas fa-capsules"></i></div>
+                    <h3>Vitaminlar</h3>
+                    <p>Immunitet uchun</p>
+                </div>
+                <div class="category-card" data-category="bolalar">
+                    <div class="category-icon"><i class="fas fa-baby"></i></div>
+                    <h3>Bolalar uchun</h3>
+                    <p>Xavfsiz preparatlar</p>
+                </div>
+                <div class="category-card" data-category="yurak">
+                    <div class="category-icon"><i class="fas fa-heartbeat"></i></div>
+                    <h3>Yurak-qon tomir</h3>
+                    <p>Yurak uchun dorilar</p>
+                </div>
+                <div class="category-card" data-category="ogriq">
+                    <div class="category-icon"><i class="fas fa-head-side-cough"></i></div>
+                    <h3>Og'riq qoldiruvchi</h3>
+                    <p>Tez yordam</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products - Dorilar -->
+    <section class="products" id="dorilar">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Dorilar</h2>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Barchasi</button>
+                    <button class="filter-btn" data-filter="ogriq">Og'riq qoldiruvchi</button>
+                    <button class="filter-btn" data-filter="antibiotik">Antibiotiklar</button>
+                    <button class="filter-btn" data-filter="yurak">Yurak</button>
+                    <button class="filter-btn" data-filter="allergiya">Allergiya</button>
+                    <button class="filter-btn" data-filter="bolalar">Bolalar</button>
+                </div>
+            </div>
+            <div class="products-grid" id="dorilarGrid">
+                <!-- Mahsulotlar JS orqali yuklanadi -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Products - Dorivor o'simliklar -->
+    <section class="products products-alt" id="osimliklar">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Dorivor o'simliklar</h2>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Barchasi</button>
+                    <button class="filter-btn" data-filter="choy">Choylar</button>
+                    <button class="filter-btn" data-filter="quritilgan">Quritilgan</button>
+                    <button class="filter-btn" data-filter="yog">Yog'lar</button>
+                    <button class="filter-btn" data-filter="sharbat">Sharbatlar</button>
+                </div>
+            </div>
+            <div class="products-grid" id="osimliklarGrid">
+                <!-- Mahsulotlar JS orqali yuklanadi -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Vitaminlar -->
+    <section class="products" id="vitaminlar">
+        <div class="container">
+            <h2 class="section-title">Vitaminlar va qo'shimchalar</h2>
+            <div class="products-grid" id="vitaminlarGrid">
+                <!-- Mahsulotlar JS orqali yuklanadi -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Aksiyalar -->
+    <section class="aksiyalar" id="aksiyalar">
+        <div class="container">
+            <h2 class="section-title">Aksiyalar va chegirmalar</h2>
+            <div class="aksiyalar-grid">
+                <div class="aksiya-card">
+                    <div class="aksiya-badge">-20%</div>
+                    <h3>Barcha vitaminlarga</h3>
+                    <p>Immunitetni mustahkamlash uchun vitaminlarga 20% chegirma</p>
+                    <span class="aksiya-muddat">31-dekabrgacha</span>
+                </div>
+                <div class="aksiya-card">
+                    <div class="aksiya-badge">-15%</div>
+                    <h3>Dorivor choylar</h3>
+                    <p>Tabiiy choylarga maxsus narxlar</p>
+                    <span class="aksiya-muddat">15-yanvargacha</span>
+                </div>
+                <div class="aksiya-card">
+                    <div class="aksiya-badge">-10%</div>
+                    <h3>Bolalar dorilari</h3>
+                    <p>Bolalar uchun barcha preparatlarga chegirma</p>
+                    <span class="aksiya-muddat">Doimiy aksiya</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us -->
+    <section class="why-us" id="haqida">
+        <div class="container">
+            <h2 class="section-title">Nima uchun bizni tanlashadi?</h2>
+            <div class="why-grid">
+                <div class="why-card">
+                    <i class="fas fa-truck-fast"></i>
+                    <h3>Tez yetkazib berish</h3>
+                    <p>Buyurtmangizni 24 soat ichida yetkazib beramiz</p>
+                </div>
+                <div class="why-card">
+                    <i class="fas fa-certificate"></i>
+                    <h3>Sifat kafolati</h3>
+                    <p>Faqat sertifikatlangan va sifatli mahsulotlar</p>
+                </div>
+                <div class="why-card">
+                    <i class="fas fa-user-doctor"></i>
+                    <h3>Professional maslahat</h3>
+                    <p>Tajribali farmatsevtlar maslahati</p>
+                </div>
+                <div class="why-card">
+                    <i class="fas fa-tags"></i>
+                    <h3>Qulay narxlar</h3>
+                    <p>Raqobatbardosh va shaffof narxlar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontakt -->
+    <section class="kontakt" id="kontakt">
+        <div class="container">
+            <h2 class="section-title">Biz bilan bog'laning</h2>
+            <div class="kontakt-content">
+                <div class="kontakt-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Manzil</h4>
+                            <p>Toshkent sh., Chilonzor tumani, Bunyodkor ko'chasi 12</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telefon</h4>
+                            <p>+998 71 200 00 00</p>
+                            <p>+998 90 123 45 67</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@apteka.uz</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Ish vaqti</h4>
+                            <p>Dushanba - Shanba: 08:00 - 22:00</p>
+                            <p>Yakshanba: 09:00 - 18:00</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="kontakt-form" id="kontaktForm">
+                    <h3>Xabar yuborish</h3>
+                    <input type="text" placeholder="Ismingiz" required>
+                    <input type="tel" placeholder="Telefon raqamingiz" required>
+                    <textarea placeholder="Xabaringiz..." rows="4" required></textarea>
+                    <button type="submit" class="btn btn-primary">Yuborish</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="#" class="logo">
+                        <i class="fas fa-leaf"></i>
+                        <span>Apteka+</span>
+                    </a>
+                    <p>Sog'lig'ingiz biz uchun muhim. Sifatli dorilar va tabiiy mahsulotlar.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Tezkor havolalar</h4>
+                    <a href="#home">Bosh sahifa</a>
+                    <a href="#dorilar">Dorilar</a>
+                    <a href="#osimliklar">Dorivor o'simliklar</a>
+                    <a href="#vitaminlar">Vitaminlar</a>
+                    <a href="#aksiyalar">Aksiyalar</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Ma'lumot</h4>
+                    <a href="#haqida">Biz haqimizda</a>
+                    <a href="#kontakt">Kontakt</a>
+                    <a href="#">Yetkazib berish</a>
+                    <a href="#">To'lov usullari</a>
+                    <a href="#">Maxfiylik siyosati</a>
+                </div>
+                <div class="footer-col">
+                    <h4>To'lov usullari</h4>
+                    <div class="payment-icons">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fas fa-money-bill-wave"></i>
+                        <span>Click</span>
+                        <span>Payme</span>
+                        <span>Uzcard</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Apteka+. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>Savat</h3>
+                <button class="close-cart" id="closeCart">&times;</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <!-- Savat elementlari -->
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Jami:</span>
+                    <strong id="cartTotal">0 so'm</strong>
+                </div>
+                <button class="btn btn-primary" id="checkoutBtn">Buyurtma berish</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Modal -->
+    <div class="product-modal" id="productModal">
+        <div class="product-modal-content">
+            <button class="close-modal" id="closeProductModal">&times;</button>
+            <div class="product-modal-body" id="productModalBody">
+                <!-- Mahsulot tafsilotlari -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
